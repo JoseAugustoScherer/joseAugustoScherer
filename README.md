@@ -1,7 +1,7 @@
 ## Hi there 👋, my name is José Augusto Scherer!
 
 ## 👤 About Me
-I’m a huge fan of Java.
+I’m a huge fan of Java and Node.
 When I’m not in front of my computer—learning something new or building small applications for fun—you’ll probably find me playing games 🎮, reading 📖, riding my motorcycle 🏍️, playing guitar 🎸 or lifting weights 💪.
 
 ## 💻 What I’m Working On
