@@ -9,9 +9,6 @@ I’m currently working on personal projects to keep my skills sharp 🔪 and co
 
 You can check out some of these projects in my pinned 📌 repositories.
 
-## 📚 What I’m Learning
-<img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f1fa-1f1f8.svg" width="100"/> <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f1ea-1f1f8.svg" width="100"/>
-
 ## 🛠️ Tech Stack
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=)
